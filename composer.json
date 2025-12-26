@@ -1,0 +1,21 @@
+{
+    "name": "m365sync/calendar-sync",
+    "description": "Sync customer visits from database to Office 365 calendars",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "vgrem/php-spo": "^3.0",
+        "catfan/medoo": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "M365Sync\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "M365Sync\\Tests\\": "tests/"
+        }
+    }
+}
+

@@ -1,0 +1,9 @@
+vendor/
+composer.lock
+config/config.php
+logs/*.log
+*.log
+
+# Keep docs folder structure but ignore if needed
+# docs/ is tracked
+
