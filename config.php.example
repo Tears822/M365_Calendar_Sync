@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'database' => [
+        'type' => 'mysql',
+        'host' => 'localhost',
+        'database' => 'bcApplication',
+        'username' => 'test_user',
+        'password' => 'test_password',
+        'charset' => 'utf8'
+    ],
+    
+    'm365' => [
+        'tenant_name' => 'your-tenant-name.onmicrosoft.com',
+        'username' => 'your-username@your-tenant-name.onmicrosoft.com',
+        'password' => 'your-password',
+        'client_id' => 'your-client-id'
+    ],
+    
+    'sync' => [
+        'timezone' => 'Europe/Zurich',
+        'default_duration_minutes' => 60,
+        'log_file' => __DIR__ . '/../logs/sync.log',
+        'log_level' => 'INFO'
+    ],
+    
+    'user_mapping' => [
+    ]
+];
+
